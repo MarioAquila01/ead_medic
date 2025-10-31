@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    container_name: pit_disparo_321
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    volumes:
+      # Monta o código-fonte para live-reloading durante o desenvolvimento
+      - ./src:/app/src
+      - ./data:/app/data

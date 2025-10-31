@@ -1,0 +1,51 @@
+# ── Node / Logs ─────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+logs/
+log/
+.pnpm-debug.log*
+
+# ── Env (nunca subir segredos) ─────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Build / Cache / Coverage ───────────────────────────────
+dist/
+build/
+.cache/
+.tmp/
+temp/
+tmp/
+coverage/
+.nyc_output/
+
+# ── Dados locais / artefatos de runtime ────────────────────
+data/
+uploads/
+*.sqlite*
+*.db
+qr.png
+
+# ── Docker (locais) ────────────────────────────────────────
+docker-compose.override.yml
+docker/*-secrets*
+*.tar
+
+# ── IDE / SO ───────────────────────────────────────────────
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Excel temporários ──────────────────────────────────────
+~$*.xlsx
+
+# ── Testes/Jest (se usar) ─────────────────────────────────
+.jest/

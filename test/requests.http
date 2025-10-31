@@ -1,0 +1,5 @@
+### Disparar
+POST http://localhost:3000/disparar
+Content-Type: application/json
+
+{}
